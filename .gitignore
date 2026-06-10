@@ -1,0 +1,38 @@
+node_modules/
+.dist/
+dist/
+build/
+coverage/
+.tmp/
+tmp/
+
+# logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# operating system files
+.DS_Store
+Thumbs.db
+
+# editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# dependencies and caches
+.pnpm-store/
+.npm/
+.eslintcache
+
+# TypeScript
+*.tsbuildinfo
